@@ -1,0 +1,10 @@
+# Goal: Task ID (e.g., Target X,Y)
+float64 target_x
+float64 target_y
+---
+# Result: Final status
+bool complete
+string final_report
+---
+# Feedback: Progress update
+float32 distance_remaining

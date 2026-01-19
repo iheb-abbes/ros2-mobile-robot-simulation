@@ -1,0 +1,3 @@
+int32 component_id
+string status_message
+float32 battery_level
